@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: November 24, 2026
+Last updated: December 12, 2026
 
 Inkspell is provided by RepraxSoftware.
 
@@ -8,7 +8,7 @@ These terms apply to your use of Inkspell ("the app"). By using the app you agre
 
 ## Using the app
 
-Inkspell is a spelling practice tool. You may use it for your own personal, non-commercial learning. Lessons are free. If you do not have Inkspell Plus, the app shows ads.
+Inkspell is a spelling practice tool. You may use it for your own personal, non-commercial learning. Lessons are free.
 
 ## Your data
 
@@ -16,7 +16,7 @@ Inkspell has no accounts. Your progress, your own words and your settings are ke
 
 ## Inkspell Plus
 
-Inkspell Plus removes ads and adds features such as extra word packs and unlimited words of your own. It is offered as a monthly subscription, a yearly subscription, or a one-time lifetime purchase. The price of each is shown in the app before you buy.
+Inkspell Plus adds features such as extra word packs and unlimited words of your own. It is offered as a monthly subscription, a yearly subscription, or a one-time lifetime purchase. The price of each is shown in the app before you buy.
 
 - **Billing.** Payment is taken from your Apple Account by Apple. We never see your payment details.
 - **Renewal.** Monthly and yearly subscriptions renew automatically for the same period, at the same price, unless you cancel at least 24 hours before the end of the current period.

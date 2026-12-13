@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: November 24, 2026
+Last updated: December 12, 2026
 
 Inkspell is provided by RepraxSoftware.
 
@@ -25,15 +25,11 @@ All of it is removed when you delete the app.
 - Your location, photos, microphone or camera.
 - Your payment details. Purchases are made through Apple, which tells the app only whether you have Inkspell Plus.
 - Any analytics about how you use the app.
+- Anything for advertising.
 
 ## Advertising
 
-If you do not have Inkspell Plus, the app shows a small banner ad on some screens. Ads are provided by Google AdMob (Google LLC).
-
-- **Ads are not personalized.** The app asks Google only for ads that are not based on your interests or history, and it does not ask for permission to track you across other apps and websites.
-- **What Google may receive.** To show an ad, measure it and prevent fraud, Google may receive information from your device, such as its model, operating system, approximate location based on your connection, and whether you viewed or tapped an ad. Google handles this under its own policies: [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
-- **Ad content.** Ads are limited to content suitable for general and parental-guidance audiences, and we block categories such as gambling, alcohol, sexual content and get-rich-quick schemes.
-- **Your choices.** Where the law requires it, including in the European Economic Area, the United Kingdom, Switzerland and some US states, the app asks for your consent before showing ads and lets you change your choice later in Settings. Inkspell Plus removes all ads.
+Inkspell shows no ads. It contains no advertising code and does not track you across other apps and websites.
 
 ## Purchases
 
